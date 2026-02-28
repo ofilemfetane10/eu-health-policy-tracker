@@ -6,15 +6,11 @@
 
 > A production-grade legislative intelligence dashboard tracking the full EU health policy pipeline — what's enacted, what's in trilogue, what's coming — with WHO, ECDC, and DG SANTE implications for each dossier.
 
----
-
 ## The Problem This Solves
 
 WHO EURO, ECDC, and DG SANTE staff currently monitor the EU legislative calendar across four or more separate sources: EUR-Lex, the EP Legislative Train, Council press releases, and the Commission Work Programme. There is no single dashboard that shows every active health dossier, its current procedural stage, what it means for public health institutions, and what's arriving in the next quarter.
 
 This tool is that dashboard.
-
----
 
 ## What's Inside
 
@@ -22,18 +18,18 @@ This tool is that dashboard.
 
 | # | Dossier | Stage |
 |---|---------|-------|
-| 01 | European Health Data Space (EHDS) — Reg. 2025/327 | ✅ Enacted |
-| 02 | EU Pharmaceutical Legislation Reform (Pharma Package) | ✅ Agreed |
-| 03 | Critical Medicines Act | 🔵 Council Position |
-| 04 | EU Biotech Act — Health Phase | 🟡 Proposed |
-| 05 | MDR/IVDR Simplification Regulation | 🟡 Proposed |
-| 06 | Safe Hearts Plan — CVD | 🟡 Plan |
-| 07 | New EP SANTE Committee | ✅ Enacted |
-| 08 | AMR Transferable Exclusivity Voucher | ✅ Agreed |
-| 09 | EU4Health Programme 2021–2027 | ✅ In Force |
-| 10 | Cross-Border Healthcare Directive (EHDS amendment) | ✅ Enacted |
-| 11 | HERA — Health Emergency Preparedness & Response Authority | ✅ Operational |
-| 12 | European Health Union — Next Phase Agenda | 📋 Roadmap |
+| 01 | European Health Data Space (EHDS) — Reg. 2025/327 | Enacted |
+| 02 | EU Pharmaceutical Legislation Reform (Pharma Package) | Agreed |
+| 03 | Critical Medicines Act | Council Position |
+| 04 | EU Biotech Act — Health Phase | Proposed |
+| 05 | MDR/IVDR Simplification Regulation | Proposed |
+| 06 | Safe Hearts Plan — CVD | Plan |
+| 07 | New EP SANTE Committee | Enacted |
+| 08 | AMR Transferable Exclusivity Voucher | Agreed |
+| 09 | EU4Health Programme 2021–2027 | In Force |
+| 10 | Cross-Border Healthcare Directive (EHDS amendment) | Enacted |
+| 11 | HERA — Health Emergency Preparedness & Response Authority | Operational |
+| 12 | European Health Union — Next Phase Agenda | Roadmap |
 
 **Each dossier includes:**
 - Current procedural stage with EUR-Lex reference
@@ -47,8 +43,6 @@ This tool is that dashboard.
 - 7-item upcoming deadline calendar through 2029
 - 4 current intelligence signals from EMA, Council, Commission
 
----
-
 ## Key Features
 
 - **Filter by stage** — narrow to Enacted, Agreed, Trilogue, Council Position, Proposed, Announced
@@ -56,8 +50,6 @@ This tool is that dashboard.
 - **Expand any dossier** — three-column detail panel: timeline · implications · actors
 - **Priority indicators** — high/medium/low urgency dots
 - **Sticky masthead** — real-time stats: total dossiers, in-trilogue count, enacted count, next wave
-
----
 
 ## Data Sources
 
@@ -71,8 +63,6 @@ All data sourced from official EU institutional publications. Every number, date
 | [Commission Work Programme 2025](https://commission.europa.eu) | Upcoming proposals, strategic priorities |
 | [EMA](https://www.ema.europa.eu) | Mandate extensions, regulatory changes |
 | [DG SANTE](https://health.ec.europa.eu) | Health union strategy, programme updates |
-
----
 
 ## Run It
 
@@ -123,13 +113,9 @@ src/
 
 **Why data embedded in `lib/data.ts`:** Every number is auditable. Every source is traceable in code comments. Zero configuration deployment. In a production WHO or EU environment these would connect to EUR-Lex SPARQL endpoints and EP Legislative Train APIs — the architecture is identical, only the data source changes.
 
----
-
 ## Aesthetic
 
 **Editorial newspaper** — DM Serif Display + DM Mono + DM Sans. Warm cream paper background (`#f5f2ec`), ink-black masthead, rule-line borders. Designed to feel like a Financial Times briefing document, not a generic SaaS dashboard. The typographic system signals: *this is a professional policy intelligence tool, not a student project.*
-
----
 
 ## Part of the EU Health Intelligence Suite
 
@@ -147,8 +133,6 @@ src/
 | [long-covid-burden](https://github.com/eu-health-intelligence/long-covid-burden) | Post-COVID burden |
 | **eu-health-policy-tracker** | **Legislative pipeline** |
 
----
-
 ## Author
 
 **Ofile Mfetane** — Health systems data analyst and developer based in Botswana, building applied analytics tools for European public health and policy research contexts.
@@ -156,8 +140,6 @@ src/
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fofile--mfetane-0a66c2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ofile-mfetane)
 [![Medium](https://img.shields.io/badge/Medium-%40ofilemfetane-000000?style=flat-square&logo=medium)](https://medium.com/@ofilemfetane)
 [![GitHub](https://img.shields.io/badge/GitHub-eu--health--intelligence-181717?style=flat-square&logo=github)](https://github.com/eu-health-intelligence)
-
----
 
 ## Licence
 
