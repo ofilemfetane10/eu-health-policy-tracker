@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #0d0f14;
+  --page: #f5f2ec;
+  --cream: #ede9df;
+  --warm: #e8e2d6;
+  --rule: #c8c0b0;
+  --muted: #9a8f7e;
+  --text: #2a2418;
+  --accent: #1a3a5c;
+  --accent2: #2d5a8e;
+  --red: #8b1a1a;
+  --amber: #7a5200;
+  --green: #1a5c2a;
+  --purple: #3d1a6b;
+
+  --status-enacted: #1a5c2a;
+  --status-enacted-bg: #e8f5eb;
+  --status-agreed: #1a3a5c;
+  --status-agreed-bg: #e5eef7;
+  --status-trilogue: #7a5200;
+  --status-trilogue-bg: #fdf3e0;
+  --status-council: #3d1a6b;
+  --status-council-bg: #f0ebf7;
+  --status-proposed: #5c3a1a;
+  --status-proposed-bg: #f7efe5;
+  --status-announced: #8b1a1a;
+  --status-announced-bg: #f7e5e5;
+
+  --sans: 'DM Sans', sans-serif;
+  --serif: 'DM Serif Display', serif;
+  --mono: 'DM Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--sans);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--rule); }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.35; transform: scale(0.75); }
+}
